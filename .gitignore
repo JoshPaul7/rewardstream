@@ -25,6 +25,10 @@ crash.*.log
 !*.example.tfvars
 !*.example.tfvars.json
 
+# Partial backend config: holds the state bucket name (contains the account ID).
+# Commit backend.example.hcl instead.
+backend.hcl
+
 # Local overrides: developer-specific, never shared
 override.tf
 override.tf.json
